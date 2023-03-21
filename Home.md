@@ -14,7 +14,7 @@
 |Reference| Use it to provide additional information with tables and reference values|
 
 
-| An Image of a bird. |(https://github.com/sachin368/writing_samples/blob/main/download.jpeg)
+[An Image of a bird.](https://github.com/sachin368/writing_samples/blob/main/download.jpeg)
 
 ## Heading 2
 
