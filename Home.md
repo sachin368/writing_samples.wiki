@@ -30,4 +30,4 @@ Here is my text
 
 Welcome to the writing_samples wiki!
 
-[sachin.d0512@gmx.de](mailto:sachin.d0512@gmx.de)
+[Sachin Jai Kumar](mailto:sachin.d0512@gmx.de)
